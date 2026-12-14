@@ -1,0 +1,6 @@
+Faiz-e-Fatmi static hosting edition
+
+Extract this ZIP. Upload all extracted files and folders to the website root (often public_html), with index.html at that root.
+Use a host that serves index.html for directory URLs and supports HTTPS. No build or npm command is needed.
+The library, profiles, artwork, and reading pages are included. Hosted account sign-in, uploads, and private records are not part of this static export.
+Use the included folder structure intact.

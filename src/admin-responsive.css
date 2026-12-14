@@ -1,0 +1,78 @@
+/* Keep the admin workspace usable on touch screens and narrow browser windows. */
+.admin-shell{min-height:100vh;grid-template-columns:232px minmax(0,1fr)}
+.admin-sidebar{top:0;height:100vh;min-width:0}
+.admin-content,.admin-workarea,.settings-page,.settings-grid,.page-builder-v2,.builder-workspace,.page-list,.live-preview-v2{min-width:0;max-width:100%}
+.admin-workarea{padding:clamp(14px,3vw,34px)}
+.admin-card,.builder-form-v2,.live-preview-v2{max-width:100%}
+.admin-mobile-switch{display:none}
+.page-search{display:grid;gap:7px;margin:12px 0;color:#53645e;font-size:13px;font-weight:700}
+.page-search input{width:100%;min-height:42px;padding:10px 12px;border:1px solid #cddbd5;border-radius:5px;background:white}
+.phone-country-picker{position:relative;min-width:170px;max-width:230px;flex:0 0 auto;direction:ltr}
+.phone-country-current{width:100%;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 10px;border:1px solid #cddbd5;border-radius:5px;background:#fff;color:#294941;font-size:12px;text-align:left}
+.phone-country-current>span{color:#287d80;font-size:17px}
+.phone-country-menu{position:absolute;z-index:80;top:calc(100% + 5px);left:0;width:min(310px,calc(100vw - 45px));padding:9px;background:#fff;border:1px solid #cddbd5;border-radius:6px;box-shadow:0 12px 32px #12372b24}
+.phone-country-menu>input{width:100%;min-height:40px;padding:9px 10px;border:1px solid #d1ddd7;border-radius:4px;font-size:13px}
+.phone-country-options{max-height:230px;overflow:auto;margin-top:6px;overscroll-behavior:contain}
+.phone-country-options button{display:block;width:100%;min-height:37px;padding:8px 10px;border:0;border-bottom:1px solid #edf0ed;background:white;color:#304843;text-align:left;font-size:13px}
+.phone-country-options button:hover,.phone-country-options button[aria-selected=true]{background:#eef6f3;color:#126d70}
+.phone-country-options>small{display:block;padding:12px;color:#66736e;font-size:12px}
+.contact-form .PhoneInput{gap:8px;direction:ltr}
+.contact-form .PhoneInputInput{min-width:0;min-height:46px;border:1px solid #cddbd5;border-radius:5px;padding:10px 12px}
+.contact-form .PhoneInputInput:focus,.phone-country-current:focus-visible,.phone-country-menu input:focus-visible{outline:2px solid #62a7a1;outline-offset:1px}
+@media(max-width:920px){
+  .admin-shell{display:block;min-height:100vh}
+  .admin-sidebar{position:relative;top:auto;width:100%;height:auto;padding:10px 14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,280px);align-items:center;gap:8px 14px}
+  .admin-brand{padding:2px 4px 6px;border:0}
+  .admin-brand>span{width:34px;height:34px}
+  .admin-mobile-switch{grid-column:2;grid-row:1;display:grid;gap:4px;margin:0;color:#dbe8e1;font-size:11px}
+  .admin-mobile-switch select{width:100%;min-height:42px;padding:8px 10px;border:1px solid #ffffff42;border-radius:5px;background:#fff;color:#1b403a;font-size:14px}
+  .admin-sidebar>.side-label,.admin-sidebar>.side-link{display:none}
+  .sidebar-bottom{grid-column:1/-1;display:flex;justify-content:flex-end;gap:8px;margin:0;padding:6px 0 0;border-top:1px solid #ffffff24}
+  .admin-content{width:100%}
+  .admin-topbar{position:sticky;top:0;z-index:40}
+  .settings-grid{grid-template-columns:minmax(0,1fr)}
+  .page-builder-v2{grid-template-columns:minmax(0,1fr)}
+  .page-list{max-height:320px;overflow:auto}
+  .builder-workspace{grid-template-columns:minmax(0,1fr)}
+  .live-preview-v2{position:static;max-height:none}
+}
+@media(max-width:600px){
+  .admin-sidebar{grid-template-columns:minmax(0,1fr);gap:7px;padding:9px 12px}
+  .admin-brand{grid-column:1;grid-row:1}
+  .admin-mobile-switch{grid-column:1;grid-row:2}
+  .sidebar-bottom{grid-column:1;justify-content:space-between}
+  .admin-topbar{height:auto;min-height:54px;padding:10px 14px}
+  .admin-topbar>div>b{font-size:14px}
+  .admin-workarea{padding:13px 12px 28px}
+  .page-heading{display:grid;gap:12px}
+  .page-heading>.gold-button{width:100%}
+  .settings-form label,.settings-form input,.settings-form textarea,.settings-form select{max-width:100%}
+  .settings-grid,.dashboard-grid,.dashboard-cards,.builder-form-v2 .title-fields,.builder-form-v2 .template-picker{grid-template-columns:minmax(0,1fr)}
+  .page-row{flex-wrap:wrap;gap:7px}
+  .page-row .page-title{width:100%;min-width:0}
+  .page-search{position:sticky;top:0;z-index:2;padding:5px 0;background:#fff}
+  .contact-form .PhoneInput{align-items:stretch}
+  .phone-country-picker{min-width:140px;max-width:48%}
+  .phone-country-current{min-height:44px;font-size:11px}
+  .phone-country-menu{width:min(310px,calc(100vw - 38px))}
+  .admin-workarea button,.admin-workarea a{touch-action:manipulation}
+}
+
+.page-search-empty{padding:12px;color:#64726e;font-size:13px}
+
+@media(min-width:921px) and (max-width:1450px){
+  .page-builder-v2{grid-template-columns:210px minmax(0,1fr);gap:14px}
+  .builder-workspace{grid-template-columns:minmax(0,1fr)}
+  .live-preview-v2{position:static;max-height:none}
+  .admin-workarea{padding:18px 22px}
+  .builder-form-v2{padding:16px}
+}
+
+.admin-topbar{top:0!important}
+.admin-shell,.admin-content,.admin-workarea,.page-builder-v2,.builder-workspace{min-width:0;width:100%;max-width:100vw;overflow-x:clip}
+.builder-form-v2 input,.builder-form-v2 textarea,.builder-form-v2 select{width:100%;max-width:100%;min-width:0}
+@media(min-width:921px) and (max-width:1450px){.builder-form-v2 .title-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.builder-form-v2 .title-fields>*{min-width:0}}
+
+.site-header .brand-mark{width:68px}.site-footer .footer-brand .brand-mark{width:68px;min-width:68px;overflow:visible}.site-header .brand-mark .allahu-logo,.site-footer .footer-brand .brand-mark .allahu-logo,.logo-preview .brand-mark .allahu-logo{display:grid!important;place-items:center;width:100%;height:100%;direction:rtl;white-space:nowrap;font:600 19px/1.55 'Noto Naskh Arabic','Traditional Arabic',serif!important;color:#147a80!important}.site-footer .footer-brand .brand-mark .allahu-logo{color:#67d5ce!important}.admin-brand>span:first-child{width:50px;min-width:50px;font:600 15px/1.5 'Noto Naskh Arabic','Traditional Arabic',serif}.login-emblem{font:600 34px/1.5 'Noto Naskh Arabic','Traditional Arabic',serif}
+.login-card .login-emblem{width:max-content;min-width:134px;height:58px;padding:0 16px;border-radius:32px;white-space:nowrap;direction:rtl;overflow:visible;font:600 23px/1.4 "Noto Naskh Arabic","Traditional Arabic",Tahoma,serif!important;margin:0 0 18px;flex:none}
+@media(max-width:480px){.login-card .login-emblem{min-width:126px;height:54px;font-size:21px!important;margin-bottom:16px}}

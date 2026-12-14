@@ -1,0 +1,12 @@
+const mongoose = require('mongoose');
+const pageSchema = new mongoose.Schema({ title:{type:String,required:true}, slug:{type:String,required:true,unique:true,lowercase:true,trim:true}, status:{type:String,enum:['published','draft'],default:'draft'}, sections:[mongoose.Schema.Types.Mixed], seo:{type:mongoose.Schema.Types.Mixed,default:{}} },{timestamps:true,strict:false});
+const settingsSchema = new mongoose.Schema({ key:{type:String,unique:true}, value:mongoose.Schema.Types.Mixed },{timestamps:true});
+const bookSchema = new mongoose.Schema({title:{type:String,required:true},titleUr:String,author:String,authorUr:String,description:String,descriptionUr:String,coverUrl:String,coverUrlDesktop:String,coverUrlMobile:String,pdfUrl:{type:String,required:true},status:{type:String,enum:['published','draft'],default:'draft'}},{timestamps:true});
+bookSchema.index({status:1,createdAt:-1});
+pageSchema.index({status:1,updatedAt:-1});
+pageSchema.index({status:1,title:'text','seo.keywords':'text'});
+const requestSchema=new mongoose.Schema({bookId:{type:mongoose.Schema.Types.ObjectId,ref:'Book'},bookTitle:{type:String,required:true},name:{type:String,required:true,maxLength:100},email:{type:String,required:true,maxLength:200},phone:{type:String,required:true,match:/^\+[1-9]\d{7,14}$/},message:{type:String,maxLength:2000},status:{type:String,enum:['new','in_progress','fulfilled','closed'],default:'new'},viewed:{type:Boolean,default:false}},{timestamps:true});
+requestSchema.index({status:1,createdAt:-1});
+const pageViewSchema=new mongoose.Schema({path:{type:String,required:true,index:true},durationSec:{type:Number,default:0,max:86400},viewedAt:{type:Date,default:Date.now,index:true}},{versionKey:false});
+const contactSchema=new mongoose.Schema({name:{type:String,required:true,maxLength:100},email:{type:String,required:true,maxLength:200},phone:{type:String,required:true,match:/^\+[1-9]\d{7,14}$/},message:{type:String,required:true,maxLength:3000},status:{type:String,enum:['new','in_progress','closed'],default:'new'},viewed:{type:Boolean,default:false}},{timestamps:true});contactSchema.index({status:1,createdAt:-1});
+module.exports={Page:mongoose.model('Page',pageSchema),Setting:mongoose.model('Setting',settingsSchema),Book:mongoose.model('Book',bookSchema),BookRequest:mongoose.model('BookRequest',requestSchema),PageView:mongoose.model('PageView',pageViewSchema),ContactMessage:mongoose.model('ContactMessage',contactSchema)};
