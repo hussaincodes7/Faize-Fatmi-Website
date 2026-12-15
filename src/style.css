@@ -465,9 +465,8 @@ figcaption{display:none!important}
 .auliya-card-copy{margin:12px 0 18px;color:#52615b;font:14px/1.75 Arial,"Noto Naskh Arabic",sans-serif;overflow-wrap:anywhere}
 .auliya-profile-card[lang="ur"] .auliya-card-copy{line-height:2}
 .auliya-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:auto;padding-top:13px;border-top:1px solid #edf0e9}
-.auliya-read-button,.auliya-source-link{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 10px;border:1px solid #d3e4dd;border-radius:6px;background:#f7faf7;color:#176d6f;font:700 11px/1.45 Arial,sans-serif;text-decoration:none}
-.auliya-read-button:hover,.auliya-source-link:hover{border-color:#88b9ae;background:#edf6f2;text-decoration:none}
-.auliya-source-link{margin-inline-start:auto}
+.auliya-read-button{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 10px;border:1px solid #d3e4dd;border-radius:6px;background:#f7faf7;color:#176d6f;font:700 11px/1.45 Arial,sans-serif;text-decoration:none}
+.auliya-read-button:hover{border-color:#88b9ae;background:#edf6f2;text-decoration:none}
 .auliya-no-results{padding:22px;border:1px dashed #c9dcd3;border-radius:10px;background:#f7faf7;color:#596b64}
 .auliya-load-more{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;margin:24px auto 0;padding:10px 18px;border:1px solid #197f7d;border-radius:7px;background:#147d80;color:white;font:700 13px/1.4 Arial,sans-serif;cursor:pointer}
 .auliya-load-more:hover{background:#0f696d}
