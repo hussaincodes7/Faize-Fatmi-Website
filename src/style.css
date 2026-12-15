@@ -436,3 +436,43 @@ figcaption{display:none!important}
 .auliya-profiles-page .research-reader #profiles>article small a{color:#11777a;overflow-wrap:anywhere}
 @media(max-width:1000px){.auliya-profiles-page .research-reader #profiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.public-page.auliya-profiles-page{padding:28px 16px 54px}.auliya-profiles-page .public-title{margin-bottom:22px;padding:22px 19px;border-radius:12px}.auliya-profiles-page .public-title h1{font-size:clamp(30px,8vw,38px)}.auliya-profiles-page .public-title>p{font-size:15px;line-height:1.75}.auliya-profiles-page .public-content{width:100%}.auliya-profiles-page .page-image-slot{width:100%;max-width:800px;margin:24px auto 34px}.auliya-profiles-page .research-reader #profiles{grid-template-columns:minmax(0,1fr);gap:12px}.auliya-profiles-page .research-reader #profiles>article{padding:19px}.auliya-profiles-page .research-reader #profiles>article h3{font-size:20px}.auliya-profiles-page .research-reader #profiles>article p{font-size:14px}}
+
+/* Auliya profiles rebuilt as a dedicated, searchable reading directory. */
+.auliya-profiles-page{max-width:1320px;padding:clamp(26px,4vw,54px) clamp(16px,4vw,54px) 82px}
+.auliya-profile-hero{max-width:1050px;margin:0 auto 34px;padding:clamp(25px,4.5vw,54px);border:1px solid #d8e6df;border-radius:16px;background:radial-gradient(ellipse at 94% 0%,#dcefe7 0,transparent 38%),linear-gradient(135deg,#f2f8f4,#fffefa 68%);box-shadow:0 15px 42px #153d300c}
+.auliya-profile-hero h1{max-width:20ch;margin:13px 0 12px;color:#123f3d;font:600 clamp(34px,5vw,58px)/1.12 Georgia,"Noto Naskh Arabic",serif;letter-spacing:-.025em;text-wrap:balance}
+.auliya-profile-hero>p{max-width:68ch;margin:0;color:#50635c;font:16px/1.8 Georgia,"Noto Naskh Arabic",serif}
+.auliya-profile-summary{display:flex;flex-wrap:wrap;gap:9px;margin-top:23px}
+.auliya-profile-summary span{display:inline-flex;align-items:center;min-height:32px;padding:6px 11px;border:1px solid #d5e5dd;border-radius:999px;background:#fffefa;color:#23635c;font:600 11px/1.4 Arial,sans-serif;letter-spacing:.03em}
+.auliya-profile-image{width:100%;max-width:800px;margin:32px auto 52px}
+.auliya-profile-image picture{display:block;width:100%;overflow:hidden;border:1px solid #dce6df;border-radius:12px;background:#f2f3ec;box-shadow:0 12px 32px #153d3012}
+.auliya-profile-image img{display:block;width:100%;height:auto;max-height:72vh;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.auliya-profile-image figcaption{margin-top:9px;color:#687772;font:12px/1.6 Arial,sans-serif;text-align:center}
+.auliya-directory{max-width:1050px;margin:0 auto}
+.auliya-directory-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:18px}
+.auliya-directory-heading h2{margin:7px 0 0;color:#123f3d;font:600 clamp(25px,3vw,34px)/1.2 Georgia,"Noto Naskh Arabic",serif}
+.auliya-result-count{flex:none;padding:7px 11px;border:1px solid #dbe7e1;border-radius:999px;background:#f4f8f5;color:#52655e;font:600 12px/1.4 Arial,sans-serif}
+.auliya-search{position:relative;display:grid;gap:7px;max-width:610px;margin:0 0 23px;color:#3b5d55;font:600 12px/1.5 Arial,sans-serif}
+.auliya-search input{width:100%;min-width:0;min-height:48px;padding:12px 46px 12px 15px;border:1px solid #cbdcd4;border-radius:8px;background:#fffefa;color:#203c36;font:15px/1.5 Arial,sans-serif;box-shadow:0 3px 12px #153d3008}
+.auliya-search input:focus{border-color:#278780;outline:3px solid #27878025}
+.auliya-search-icon{position:absolute;right:14px;bottom:8px;color:#39776f;font:29px/1 Arial,sans-serif;pointer-events:none}
+.auliya-profile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
+.auliya-profile-card{display:flex;min-width:0;flex-direction:column;padding:20px;border:1px solid #dce7e1;border-radius:11px;background:#fffefa;box-shadow:0 5px 18px #153d3009;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.auliya-profile-card:hover{transform:translateY(-3px);border-color:#9dc5b8;box-shadow:0 12px 26px #153d3013}
+.auliya-card-index{display:grid;place-items:center;width:33px;height:33px;margin-bottom:13px;border-radius:50%;background:#eaf4ef;color:#167777;font:700 11px/1 Arial,sans-serif}
+.auliya-profile-card h3{margin:0;color:#123f3d;font:700 18px/1.45 Georgia,"Noto Naskh Arabic",serif;overflow-wrap:anywhere}
+.auliya-card-alt-name{margin:6px 0 0;color:#197779;font:16px/1.9 "Noto Naskh Arabic","Noto Nastaliq Urdu",Tahoma,serif}
+.auliya-card-copy{margin:12px 0 18px;color:#52615b;font:14px/1.75 Arial,"Noto Naskh Arabic",sans-serif;overflow-wrap:anywhere}
+.auliya-profile-card[lang="ur"] .auliya-card-copy{line-height:2}
+.auliya-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:auto;padding-top:13px;border-top:1px solid #edf0e9}
+.auliya-read-button,.auliya-source-link{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 10px;border:1px solid #d3e4dd;border-radius:6px;background:#f7faf7;color:#176d6f;font:700 11px/1.45 Arial,sans-serif;text-decoration:none}
+.auliya-read-button:hover,.auliya-source-link:hover{border-color:#88b9ae;background:#edf6f2;text-decoration:none}
+.auliya-source-link{margin-inline-start:auto}
+.auliya-no-results{padding:22px;border:1px dashed #c9dcd3;border-radius:10px;background:#f7faf7;color:#596b64}
+.auliya-load-more{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;margin:24px auto 0;padding:10px 18px;border:1px solid #197f7d;border-radius:7px;background:#147d80;color:white;font:700 13px/1.4 Arial,sans-serif;cursor:pointer}
+.auliya-load-more:hover{background:#0f696d}
+[dir="rtl"].auliya-profiles-page .auliya-profile-hero h1,[dir="rtl"].auliya-profiles-page .auliya-profile-hero>p,[dir="rtl"].auliya-profiles-page .auliya-card-copy{text-align:right}
+[dir="rtl"].auliya-profiles-page .auliya-profile-hero h1{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",Tahoma,serif;line-height:1.7;letter-spacing:0}
+[dir="rtl"].auliya-profiles-page .auliya-directory-heading h2{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",Tahoma,serif;line-height:1.7}
+@media(max-width:1000px){.auliya-profile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}}
+@media(max-width:640px){.auliya-profiles-page{padding:24px 16px 55px}.auliya-profile-hero{margin-bottom:25px;padding:23px 19px;border-radius:13px}.auliya-profile-hero h1{font-size:clamp(31px,8.5vw,40px)}.auliya-profile-hero>p{font-size:15px;line-height:1.75}.auliya-profile-summary{margin-top:17px}.auliya-profile-image{width:100%;max-width:800px;margin:23px auto 34px}.auliya-profile-image picture{border-radius:9px}.auliya-directory-heading{align-items:flex-start;flex-direction:column;gap:8px}.auliya-directory-heading h2{font-size:27px}.auliya-result-count{font-size:11px}.auliya-search{margin-bottom:16px}.auliya-profile-grid{grid-template-columns:minmax(0,1fr);gap:11px}.auliya-profile-card{padding:18px}.auliya-profile-card h3{font-size:19px}.auliya-card-copy{font-size:14px}}
