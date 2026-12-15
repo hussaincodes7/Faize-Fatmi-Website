@@ -417,3 +417,22 @@ figcaption{display:none!important}
 .auliya-profiles-page .research-reader #profiles>article small{overflow-wrap:anywhere}
 @media(max-width:1000px){.auliya-profiles-page .research-reader #profiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}}
 @media(max-width:640px){.public-page.auliya-profiles-page{padding:30px 16px 60px}.auliya-profiles-page .research-reader{width:100%;margin:24px 0}.auliya-profiles-page .research-reader #profiles{grid-template-columns:minmax(0,1fr);gap:12px}.auliya-profiles-page .research-reader #profiles>article{padding:18px}.auliya-profiles-page .research-reader #profiles>article h3{font-size:20px}}
+
+/* Refined Auliya profiles page layout; image returns to its previous reading width. */
+.public-page.auliya-profiles-page{max-width:1320px;padding-inline:clamp(16px,3vw,38px)}
+.auliya-profiles-page .public-title{max-width:1120px;margin:0 auto 30px;padding:clamp(24px,4vw,46px);border:1px solid #d9e7e1;border-radius:14px;background:linear-gradient(135deg,#f2f8f5 0%,#fffefa 72%);box-shadow:0 12px 32px #153d3010}
+.auliya-profiles-page .public-title h1{max-width:22ch;margin:12px 0;font-size:clamp(34px,4vw,50px);line-height:1.18;text-wrap:balance}
+.auliya-profiles-page .public-title>p{max-width:68ch;margin:12px 0 0;font-size:17px;line-height:1.8}
+.auliya-profiles-page .public-content{max-width:1120px;margin-inline:auto;min-width:0}
+.auliya-profiles-page .page-image-slot{width:100%;max-width:800px;margin:30px auto 46px}
+.auliya-profiles-page .research-reader{width:100%;max-width:1120px;min-width:0;margin:0 auto}
+.auliya-profiles-page .research-reader>a:first-child{display:inline-flex;align-items:center;min-height:38px;margin-bottom:18px;padding:7px 13px;border:1px solid #d6e5df;border-radius:999px;background:#f4f8f5;color:#17605c;font:600 13px/1.5 Arial,sans-serif}
+.auliya-profiles-page .research-reader #profiles>article{position:relative;padding:22px;border:1px solid #dce7e1;border-top:3px solid #187f7c;border-radius:10px;background:linear-gradient(180deg,#fffefa,#fbfcf8);box-shadow:0 5px 18px #153d300a;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.auliya-profiles-page .research-reader #profiles>article:hover{transform:translateY(-3px);border-color:#a8cbc0;box-shadow:0 12px 26px #153d3015}
+.auliya-profiles-page .research-reader #profiles>article h3{color:#123f3d;font-size:clamp(18px,1.55vw,21px);line-height:1.5}
+.auliya-profiles-page .research-reader #profiles>article p{color:#4d5d57;font-size:14px;line-height:1.8}
+.auliya-profiles-page .research-reader #profiles>article p[lang=ur]{color:#465a53;font-size:17px;line-height:2}
+.auliya-profiles-page .research-reader #profiles>article small{margin-top:12px;color:#687772;font-size:12px;line-height:1.6}
+.auliya-profiles-page .research-reader #profiles>article small a{color:#11777a;overflow-wrap:anywhere}
+@media(max-width:1000px){.auliya-profiles-page .research-reader #profiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.public-page.auliya-profiles-page{padding:28px 16px 54px}.auliya-profiles-page .public-title{margin-bottom:22px;padding:22px 19px;border-radius:12px}.auliya-profiles-page .public-title h1{font-size:clamp(30px,8vw,38px)}.auliya-profiles-page .public-title>p{font-size:15px;line-height:1.75}.auliya-profiles-page .public-content{width:100%}.auliya-profiles-page .page-image-slot{width:100%;max-width:800px;margin:24px auto 34px}.auliya-profiles-page .research-reader #profiles{grid-template-columns:minmax(0,1fr);gap:12px}.auliya-profiles-page .research-reader #profiles>article{padding:19px}.auliya-profiles-page .research-reader #profiles>article h3{font-size:20px}.auliya-profiles-page .research-reader #profiles>article p{font-size:14px}}
