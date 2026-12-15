@@ -406,3 +406,14 @@ figcaption{display:none!important}
 @media(max-width:380px){.hero-carousel .hero-inner{padding-inline:42px}.hero-inner h1{font-size:31px}.hero-inner h1[dir="rtl"]{font-size:30px!important}}
 
 .embedded-image-editor{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:14px 0;padding:13px;border:1px solid var(--line);border-radius:8px;background:#f7faf8}.embedded-image-editor>strong,.embedded-image-editor>p{grid-column:1/-1;margin:0}.embedded-image-item{grid-column:1/-1;min-width:0;padding:11px;border:1px solid var(--line);border-radius:7px;background:#fffefa}.embedded-image-item h4{margin:0 0 9px;color:var(--green);font-size:12px}.embedded-image-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.embedded-image-pair .upload-field{min-width:0;overflow:hidden}.embedded-image-pair .upload-field input[type=file]{display:block;width:100%;max-width:100%;font-size:12px}.embedded-image-pair .upload-image-preview{display:block;width:100%;max-height:220px;object-fit:contain}@media(max-width:700px){.embedded-image-pair{grid-template-columns:minmax(0,1fr)}}
+/* Auliya profiles directory: readable cards with a stable responsive grid. */
+.public-page.auliya-profiles-page{max-width:1320px;min-width:0}
+.auliya-profiles-page .public-content{max-width:none;min-width:0}
+.auliya-profiles-page .research-reader{width:100%;max-width:1120px;min-width:0;margin-inline:auto}
+.auliya-profiles-page .research-reader #profiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px;width:100%;min-width:0}
+.auliya-profiles-page .research-reader #profiles>article{min-width:0;max-width:100%;margin:0;padding:20px;border:1px solid var(--line);border-radius:8px;background:#fffefa;overflow-wrap:anywhere;word-break:normal}
+.auliya-profiles-page .research-reader #profiles>article h3{margin:0 0 12px;line-height:1.45;overflow-wrap:anywhere}
+.auliya-profiles-page .research-reader #profiles>article p{line-height:1.75;overflow-wrap:anywhere}
+.auliya-profiles-page .research-reader #profiles>article small{overflow-wrap:anywhere}
+@media(max-width:1000px){.auliya-profiles-page .research-reader #profiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}}
+@media(max-width:640px){.public-page.auliya-profiles-page{padding:30px 16px 60px}.auliya-profiles-page .research-reader{width:100%;margin:24px 0}.auliya-profiles-page .research-reader #profiles{grid-template-columns:minmax(0,1fr);gap:12px}.auliya-profiles-page .research-reader #profiles>article{padding:18px}.auliya-profiles-page .research-reader #profiles>article h3{font-size:20px}}
