@@ -166,3 +166,9 @@
 .page-richtext .page-image-context-label{color:#147a7f;font:700 10px/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .page-richtext .page-image-context-title{color:#123f3d;font-size:15px;line-height:1.45}
 .page-richtext .page-image-context-description{color:#53635d;font-size:13px;line-height:1.65}
+
+/* Align contextual photo corners with the card; keep the image flush to its caption. */
+.page-richtext .page-image-contextual{box-sizing:border-box;padding:0!important;overflow:hidden;border-radius:12px}
+.page-richtext .page-image-contextual picture{display:block;width:100%;margin:0!important;padding:0!important;overflow:hidden;border-radius:11px 11px 0 0!important}
+.page-richtext .page-image-contextual picture img{display:block;width:100%!important;max-width:none!important;margin:0!important;border-radius:11px 11px 0 0!important}
+.page-richtext .page-image-contextual figcaption{box-sizing:border-box;margin:0!important;padding:13px 16px 16px;border-top:1px solid #dce7e1;border-radius:0 0 11px 11px}
