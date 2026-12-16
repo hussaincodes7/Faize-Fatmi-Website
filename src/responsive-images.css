@@ -103,3 +103,12 @@
 .hero-carousel[dir="rtl"] .slider-arrow.prev svg{transform:none}
 .hero-carousel[dir="rtl"] .slider-arrow.next svg{transform:scaleX(-1)}
 @media(max-width:760px){.hero-carousel[dir="rtl"] .slider-arrow.prev{right:8px}.hero-carousel[dir="rtl"] .slider-arrow.next{left:8px}}
+
+/* Heritage cards use landscape images on phones too; the generic CMS mobile rule is portrait. */
+@media(max-width:760px){
+  .heritage-collections-page .heritage-group>a .page-image-slot{aspect-ratio:16/9!important}
+  .heritage-collections-page .heritage-group>a .page-image-slot picture{width:100%!important;height:auto!important}
+  .heritage-collections-page .heritage-group>a .page-image-slot img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:16/9!important;object-fit:cover!important;object-position:center!important}
+}
+
+
