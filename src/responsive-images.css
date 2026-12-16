@@ -124,3 +124,21 @@
   object-fit:cover;
   object-position:center;
 }
+
+/* Full-width image layout for nested Heritage page figures on phone and desktop. */
+.heritage-detail-page .public-content .grid{grid-template-columns:minmax(0,1fr)!important}
+.heritage-detail-page .public-content .heritage-photo{grid-column:1/-1;width:100%;max-width:none;min-width:0}
+.heritage-detail-page .public-content .heritage-photo .page-image-slot{width:100%;max-width:none;margin-inline:0}
+.heritage-detail-page .public-content .heritage-photo .page-image-slot picture,
+.heritage-detail-page .public-content .heritage-photo .page-image-slot picture img{display:block;width:100%!important;max-width:none}
+.heritage-detail-page .public-content .heritage-photo .page-image-slot picture img{height:auto!important;object-fit:cover;object-position:center}
+
+/* Let Heritage card thumbnails reach the card edges; the card itself clips the rounded corners. */
+.homepage-heritage .heritage-group>a,
+.heritage-collections-page .heritage-group>a{overflow:visible}
+.homepage-heritage .heritage-group>a>img,
+.heritage-collections-page .heritage-group>a>img{width:calc(100% + 44px);max-width:none;margin:-22px -22px 14px;border-radius:11px 11px 0 0}
+@media(max-width:640px){
+  .homepage-heritage .heritage-group>a>img,
+  .heritage-collections-page .heritage-group>a>img{width:calc(100% + 36px);margin:-18px -18px 14px;border-radius:11px 11px 0 0}
+}
