@@ -500,3 +500,6 @@ figcaption{display:none!important}
 .heritage-collections-page .homepage-heritage>p:last-child a{text-decoration:none}
 @media(max-width:1000px){.heritage-collections-page .heritage-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media(max-width:640px){.public-page.heritage-collections-page{padding:26px 16px 54px}.heritage-collections-page .public-content{width:100%}.heritage-collections-page .heritage-grid{grid-template-columns:minmax(0,1fr);gap:12px}.heritage-collections-page .heritage-group{padding:18px}.heritage-collections-page .heritage-group>a .page-image-slot{margin:-18px -18px 14px;width:calc(100% + 36px)}.heritage-collections-page .heritage-group>a .page-image-slot img{height:clamp(175px,54vw,230px)}.heritage-collections-page .heritage-group>a h3{font-size:20px}.heritage-collections-page .heritage-group>p{font-size:14px}.heritage-collections-page .heritage-names{font-size:14px;line-height:1.8}}
+
+/* Keep the Heritage page lead image at its original editorial width. */
+.heritage-collections-page>.public-content>.page-image-slot{width:100%;max-width:800px;margin:28px auto 40px}
