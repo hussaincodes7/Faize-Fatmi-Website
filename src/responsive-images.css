@@ -158,3 +158,12 @@
   .public-content .page-richtext .grid:has(.page-image-slot){grid-template-columns:minmax(0,1fr)!important}
   .public-content .page-richtext .grid .page-image-slot{grid-column:1/-1!important;width:100%!important;max-width:100%!important;margin:16px 0!important}
 }
+
+/* Make contextual rich-text image cards feel part of their page. */
+.page-richtext .page-image-contextual{overflow:hidden;border:1px solid #dce7e1;border-radius:12px;background:#f6f9f6;box-shadow:0 5px 18px #153d300b}
+.page-richtext .page-image-contextual picture{overflow:hidden;border-radius:8px}
+.page-richtext .page-image-contextual figcaption{display:grid!important;gap:5px;margin:0!important;padding:12px 14px;border-top:1px solid #dce7e1;color:#455b54}
+.page-richtext .page-image-context-label{color:#147a7f;font:700 10px/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.page-richtext .page-image-context-title{color:#123f3d;font-size:15px;line-height:1.45}
+.page-richtext .page-image-context-description{color:#53635d;font-size:13px;line-height:1.65}
+.page-richtext .page-image-context-credit{color:#75817b;font-size:10px;line-height:1.5}
