@@ -152,3 +152,9 @@
   .public-content .page-richtext figure.page-image-slot picture,
   .public-content .page-richtext figure.page-image-slot picture img{display:block;width:100%!important;max-width:none!important}
 }
+
+/* Inline CMS photos should occupy a full row even when legacy markup nests them in grids. */
+@media(max-width:760px){
+  .public-content .page-richtext .grid:has(.page-image-slot){grid-template-columns:minmax(0,1fr)!important}
+  .public-content .page-richtext .grid .page-image-slot{grid-column:1/-1!important;width:100%!important;max-width:100%!important;margin:16px 0!important}
+}
