@@ -142,3 +142,13 @@
   .homepage-heritage .heritage-group>a>img,
   .heritage-collections-page .heritage-group>a>img{width:calc(100% + 36px);margin:-18px -18px 14px;border-radius:11px 11px 0 0}
 }
+
+/* Inline CMS photos should fill the rich-text column on every public page. */
+@media(max-width:760px){
+  .public-content .page-richtext figure{min-width:0;margin-inline:0!important}
+  .public-content .page-richtext .grid>figure:has(.page-image-slot){grid-column:1/-1;width:100%!important;max-width:100%!important;margin:16px 0!important}
+  .public-content .page-richtext .grid>figure.page-image-slot{grid-column:1/-1;width:100%!important;max-width:100%!important;margin:16px 0!important}
+  .public-content .page-richtext figure.page-image-slot{display:block;width:100%!important;max-width:100%!important;margin:16px 0!important}
+  .public-content .page-richtext figure.page-image-slot picture,
+  .public-content .page-richtext figure.page-image-slot picture img{display:block;width:100%!important;max-width:none!important}
+}
