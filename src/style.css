@@ -503,3 +503,8 @@ figcaption{display:none!important}
 
 /* Keep the Heritage page lead image at its original editorial width. */
 .heritage-collections-page>.public-content>.page-image-slot{width:100%;max-width:800px;margin:28px auto 40px}
+
+/* Give every Heritage collection card the same image frame and crop. */
+.heritage-collections-page .heritage-group>a .page-image-slot{aspect-ratio:16/9;height:auto}
+.heritage-collections-page .heritage-group>a .page-image-slot picture{display:block;width:100%;height:100%}
+.heritage-collections-page .heritage-group>a .page-image-slot img{display:block;width:100%;height:100%;max-height:none;aspect-ratio:16/9;object-fit:cover;object-position:center}
