@@ -475,3 +475,11 @@ figcaption{display:none!important}
 [dir="rtl"].auliya-profiles-page .auliya-directory-heading h2{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",Tahoma,serif;line-height:1.7}
 @media(max-width:1000px){.auliya-profile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}}
 @media(max-width:640px){.auliya-profiles-page{padding:24px 16px 55px}.auliya-profile-hero{margin-bottom:25px;padding:23px 19px;border-radius:13px}.auliya-profile-hero h1{font-size:clamp(31px,8.5vw,40px)}.auliya-profile-hero>p{font-size:15px;line-height:1.75}.auliya-profile-summary{margin-top:17px}.auliya-profile-image{width:100%;max-width:800px;margin:23px auto 34px}.auliya-profile-image picture{border-radius:9px}.auliya-directory-heading{align-items:flex-start;flex-direction:column;gap:8px}.auliya-directory-heading h2{font-size:27px}.auliya-result-count{font-size:11px}.auliya-search{margin-bottom:16px}.auliya-profile-grid{grid-template-columns:minmax(0,1fr);gap:11px}.auliya-profile-card{padding:18px}.auliya-profile-card h3{font-size:19px}.auliya-card-copy{font-size:14px}}
+
+/* Heritage collection cards use their own responsive section image slots. */
+.homepage-heritage .heritage-group>a{display:block;overflow:hidden;border-radius:8px 8px 0 0}
+.homepage-heritage .heritage-group>a .page-image-slot{width:calc(100% + 44px);max-width:none;margin:-22px -22px 14px;overflow:hidden;border:0;border-radius:8px 8px 0 0;background:#edf2ee}
+.homepage-heritage .heritage-group>a .page-image-slot picture{display:block;width:100%;height:100%}
+.homepage-heritage .heritage-group>a .page-image-slot img{display:block;width:100%;height:clamp(155px,18vw,220px);max-height:none;margin:0;aspect-ratio:auto;object-fit:cover;border:0;border-radius:inherit}
+.homepage-heritage .heritage-group>a h3{margin:0 0 8px}
+@media(max-width:760px){.homepage-heritage .heritage-group>a .page-image-slot img{height:190px}}
