@@ -483,3 +483,20 @@ figcaption{display:none!important}
 .homepage-heritage .heritage-group>a .page-image-slot img{display:block;width:100%;height:clamp(155px,18vw,220px);max-height:none;margin:0;aspect-ratio:auto;object-fit:cover;border:0;border-radius:inherit}
 .homepage-heritage .heritage-group>a h3{margin:0 0 8px}
 @media(max-width:760px){.homepage-heritage .heritage-group>a .page-image-slot img{height:190px}}
+
+/* Heritage collection cards: restore the intended multi-column collection grid. */
+.public-page.heritage-collections-page{max-width:1320px;padding-inline:clamp(18px,4vw,54px)}
+.heritage-collections-page .public-content{max-width:1160px;margin-inline:auto;min-width:0}
+.heritage-collections-page .homepage-heritage{width:100%;max-width:none;margin:22px 0 48px}
+.heritage-collections-page .heritage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:18px;width:100%;min-width:0}
+.heritage-collections-page .heritage-group{display:flex;min-width:0;height:100%;flex-direction:column;padding:22px;border:1px solid #dce7e1;border-radius:12px;background:#fffefa;box-shadow:0 6px 20px #153d300b;overflow:hidden}
+.heritage-collections-page .heritage-group>a{flex:none;color:#123f3d;text-decoration:none}
+.heritage-collections-page .heritage-group>a h3{font:700 19px/1.45 Georgia,"Noto Naskh Arabic",serif;overflow-wrap:anywhere}
+.heritage-collections-page .heritage-group>p{margin:4px 0 10px;color:#53635d;font:14px/1.7 Arial,"Noto Naskh Arabic",sans-serif}
+.heritage-collections-page .heritage-names{margin:0;padding-inline-start:23px;color:#455b54;font:13px/1.75 Arial,"Noto Naskh Arabic",sans-serif}
+.heritage-collections-page .heritage-names li{margin:2px 0;padding-inline-start:2px}
+.heritage-collections-page .heritage-names a{color:#176c6d;text-decoration:underline;text-decoration-color:#bad3ca;text-underline-offset:3px;overflow-wrap:anywhere}
+.heritage-collections-page .homepage-heritage>p:last-child{margin:22px 0 0;padding:14px 16px;border:1px solid #d9e8e1;border-radius:8px;background:#f1f7f3;color:#176c6d;font-weight:700}
+.heritage-collections-page .homepage-heritage>p:last-child a{text-decoration:none}
+@media(max-width:1000px){.heritage-collections-page .heritage-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:640px){.public-page.heritage-collections-page{padding:26px 16px 54px}.heritage-collections-page .public-content{width:100%}.heritage-collections-page .heritage-grid{grid-template-columns:minmax(0,1fr);gap:12px}.heritage-collections-page .heritage-group{padding:18px}.heritage-collections-page .heritage-group>a .page-image-slot{margin:-18px -18px 14px;width:calc(100% + 36px)}.heritage-collections-page .heritage-group>a .page-image-slot img{height:clamp(175px,54vw,230px)}.heritage-collections-page .heritage-group>a h3{font-size:20px}.heritage-collections-page .heritage-group>p{font-size:14px}.heritage-collections-page .heritage-names{font-size:14px;line-height:1.8}}
